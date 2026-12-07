@@ -1,3 +1,4 @@
+import Header from "./components/Header.jsx";
 import './App.css'
 import dogImage from './assets/husky.jpg'
 
@@ -13,6 +14,7 @@ function App() {
   return (
 
     <div>
+      <Header />
       
       <h1>Hello, React!</h1>
 

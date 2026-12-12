@@ -1,47 +1,24 @@
-import Header from "./components/Header.jsx";
+import { HashRouter, Routes, Route } from 'react-router-dom'
+import Header from './components/Header.jsx'
+import Home from './pages/Home.jsx'
+import About from './pages/About.jsx'
+import Work from './pages/Work.jsx'
+import Resume from './pages/Resume.jsx'
 import './App.css'
-import dogImage from './assets/husky.jpg'
 
 function App() {
-
-  const yourName = "Bin";
-
-  const currentYear = 2026;
-
-  const favoriteColor = "blue";
-
-
   return (
-
-    <div>
+    <HashRouter>
       <Header />
-      
-      <h1>Hello, React!</h1>
 
-      <h2>My name is {yourName}</h2>
-
-      <p>I’m learning React in {currentYear}.</p>
-
-      <p>This is my first React component!</p>
-
-      <p>My favorite color is {favoriteColor}.</p>
-
-      <h2>Three things I’m excited to build with React</h2>
-
-       <img src={dogImage} alt="Cute husky dog" width="180" className='object-center' />
-      <ul>
-        <li>Interactive websites</li>
-        <li>Reusable UI components</li>
-        <li>Creative portfolio projects</li>
-      </ul>
-
-     
-
-    </div>
-
-  );
-
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
+    </HashRouter>
+  )
 }
 
-
-export default App;
+export default App
